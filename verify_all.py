@@ -356,7 +356,7 @@ def test_lean_hygiene():
     lean_path = os.path.join(os.path.dirname(os.path.abspath(__file__)), "Form21756ZeroNorm.lean")
     with open(lean_path, "r", encoding="utf-8") as f:
         text = f.read()
-    banned = ["sor" + "ry", "adm" + "it", "native_" + "decide", "implemented_" + "by", "sorry" + "Ax", "#ev" + "al", "macro_" + "rules", "el" + "ab "]
+    banned = ["sor" + "ry", "adm" + "it", "native_" + "decide", "implemented_" + "by", "sor" + "ryAx", "#ev" + "al", "macro_" + "rules", "el" + "ab "]
     for tok in banned:
         assert tok not in text, f"Banned token found in Lean file: {tok}"
     for line in text.splitlines():

@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR #4815](https://img.shields.io/badge/unsolved--science-PR_%234815-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4815)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete resolution of **Remark 2** (zero-norm left polynomials, $\nu(C) = 0$) from Zijia Li, Daniel F. Scharler, and Hans-Peter Schröcker, *Factorization results for left polynomials in some associative real algebras: State of the art, applications, and open questions* (`arXiv:1803.06194`, *J. Comput. Appl. Math.* 349, 2019, pp. 508–522; `FORM-21756`).
 
