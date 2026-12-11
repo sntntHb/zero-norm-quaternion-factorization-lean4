@@ -1,0 +1,23 @@
+{
+  "title": "Zero-Norm Left Polynomial Factorization in Split & Dual Quaternions in Lean 4 (arXiv:1803.06194)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) complete resolution of Remark 2 (zero-norm left polynomials, $\\nu(C) = 0$) from Zijia Li, Daniel F. Scharler, and Hans-Peter Schröcker, Factorization results for left polynomials in some associative real algebras: State of the art, applications, and open questions (arXiv:1803.06194, J. Comput. Appl. Math. 349, 2019, pp. 508–522; FORM-21756).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:1803.06194",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}
