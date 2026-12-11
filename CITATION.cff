@@ -8,3 +8,11 @@ repository-code: "https://github.com/sntntHb/zero-norm-quaternion-factorization-
 license: MIT
 version: "1.0.0"
 date-released: "2026-12-11"
+doi: "10.5281/zenodo.25076072"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25076072"
+    description: "Zenodo archive for v1.0.0"
+  - type: doi
+    value: "10.5281/zenodo.25076071"
+    description: "Zenodo concept DOI (all versions)"
